@@ -1,0 +1,77 @@
+{
+  "num_states": 4,
+  "r_max": 1.5,
+  "pools": [
+    {
+      "pool_id": "pool_1_balanced",
+      "operator": [
+        [0.25, 0.25, 0.25, 0.25],
+        [0.23, 0.22, 0.01, 0.01]
+      ],
+      "y_obs": [0.575, 0.242],
+      "half_width": [0.025, 0.020]
+    },
+    {
+      "pool_id": "pool_2_state0_enriched",
+      "operator": [
+        [0.55, 0.15, 0.20, 0.10],
+        [0.506, 0.132, 0.008, 0.004]
+      ],
+      "y_obs": [0.465, 0.225],
+      "half_width": [0.025, 0.020]
+    }
+  ],
+  "queries": [
+    {
+      "name": "r_state0_minus_r_state1",
+      "contrast": [1.0, -1.0, 0.0, 0.0],
+      "offset": 0.0,
+      "margin": 0.0,
+      "weight": 1.0
+    },
+    {
+      "name": "r_state1_minus_r_state2",
+      "contrast": [0.0, 1.0, -1.0, 0.0],
+      "offset": 0.0,
+      "margin": 0.0,
+      "weight": 1.0
+    },
+    {
+      "name": "r_state2_minus_r_state3",
+      "contrast": [0.0, 0.0, 1.0, -1.0],
+      "offset": 0.0,
+      "margin": 0.0,
+      "weight": 1.0
+    }
+  ],
+  "candidates": [
+    {
+      "action_id": "mix_prep_oblique_cost2",
+      "weight_vector": [0.15, 0.55, 0.20, 0.10],
+      "half_width": 0.024,
+      "noise_sd": 0.012,
+      "cost": 2
+    },
+    {
+      "action_id": "mix_bystander_split_cost2",
+      "weight_vector": [0.10, 0.10, 0.65, 0.15],
+      "half_width": 0.024,
+      "noise_sd": 0.012,
+      "cost": 2
+    },
+    {
+      "action_id": "mix_coarse_bulk_cost1",
+      "weight_vector": [0.30, 0.30, 0.20, 0.20],
+      "half_width": 0.035,
+      "noise_sd": 0.018,
+      "cost": 1
+    },
+    {
+      "action_id": "mix_state3_enriched_cost1",
+      "weight_vector": [0.15, 0.15, 0.15, 0.55],
+      "half_width": 0.032,
+      "noise_sd": 0.016,
+      "cost": 1
+    }
+  ]
+}

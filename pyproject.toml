@@ -9,13 +9,6 @@ description = "Identifiability-aware learning, polyhedral certification and roll
 readme = "README.md"
 license = {text = "Apache-2.0"}
 requires-python = ">=3.10"
-authors = [
-    {name = "Jiahui Guan"},
-    {name = "Jiale Zhou"},
-    {name = "Xuxin He"},
-    {name = "Tianxu Lv", email = "tylerlv@tencent.com"},
-    {name = "Junwen Wang", email = "junwen@hku.hk"},
-]
 keywords = [
     "functional-precision-medicine",
     "drug-screening",
